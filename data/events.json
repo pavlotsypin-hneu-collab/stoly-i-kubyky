@@ -1,0 +1,91 @@
+[
+  {
+    "id": "e1",
+    "gameId": "carcassonne",
+    "dayOffset": 2,
+    "startTime": "19:00",
+    "endTime": "21:00",
+    "clubId": "mipl",
+    "tableId": "mipl-3",
+    "seats": 5,
+    "organizerId": "u-olena",
+    "participants": [
+      "u-olena",
+      "u-maksym"
+    ],
+    "queue": [],
+    "description": "Граємо з доповненням «Трактири й собори». Новачкам пояснимо правила."
+  },
+  {
+    "id": "e2",
+    "gameId": "dixit",
+    "dayOffset": 3,
+    "startTime": "17:00",
+    "endTime": "19:00",
+    "clubId": "shosta-gran",
+    "tableId": "sg-1",
+    "seats": 6,
+    "organizerId": "u-dmytro",
+    "participants": [
+      "u-dmytro",
+      "u-anna"
+    ],
+    "queue": [],
+    "description": "Легкий вечір для знайомства, досвід не потрібен."
+  },
+  {
+    "id": "e3",
+    "gameId": "pandemic",
+    "dayOffset": 4,
+    "startTime": "15:00",
+    "endTime": "17:00",
+    "clubId": "pishak",
+    "tableId": "p-2",
+    "seats": 4,
+    "organizerId": "u-olena",
+    "participants": [
+      "u-olena",
+      "u-anna",
+      "u-maksym"
+    ],
+    "queue": [],
+    "description": "Рятуємо світ разом, рівень складності «Нормальний»."
+  },
+  {
+    "id": "e4",
+    "gameId": "munchkin",
+    "dayOffset": 3,
+    "startTime": "17:00",
+    "endTime": "19:30",
+    "clubId": "mipl",
+    "tableId": "mipl-4",
+    "seats": 6,
+    "organizerId": "u-dmytro",
+    "participants": [
+      "u-dmytro",
+      "u-anna",
+      "u-maksym",
+      "u-olena",
+      "u-x1",
+      "u-x2"
+    ],
+    "queue": [],
+    "description": "Повний стіл, але можна стати в чергу."
+  },
+  {
+    "id": "e5",
+    "gameId": "catan",
+    "dayOffset": 5,
+    "startTime": "18:00",
+    "endTime": "19:30",
+    "clubId": "shosta-gran",
+    "tableId": "sg-3",
+    "seats": 4,
+    "organizerId": "u-olena",
+    "participants": [
+      "u-olena"
+    ],
+    "queue": [],
+    "description": "Базова версія без доповнень."
+  }
+]

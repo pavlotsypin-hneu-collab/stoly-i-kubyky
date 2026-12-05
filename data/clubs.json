@@ -1,0 +1,104 @@
+[
+  {
+    "id": "mipl",
+    "name": "Клуб «Мипл»",
+    "address": "вул. Сумська, 45",
+    "ownerId": "u-owner",
+    "tables": [
+      {
+        "id": "mipl-1",
+        "name": "Стіл 1",
+        "capacity": 6,
+        "active": true
+      },
+      {
+        "id": "mipl-2",
+        "name": "Стіл 2",
+        "capacity": 4,
+        "active": true
+      },
+      {
+        "id": "mipl-3",
+        "name": "Стіл 3",
+        "capacity": 6,
+        "active": true
+      },
+      {
+        "id": "mipl-4",
+        "name": "Стіл 4",
+        "capacity": 8,
+        "active": true
+      }
+    ]
+  },
+  {
+    "id": "shosta-gran",
+    "name": "Антикафе «Шоста грань»",
+    "address": "просп. Науки, 12",
+    "ownerId": null,
+    "tables": [
+      {
+        "id": "sg-1",
+        "name": "Стіл 1",
+        "capacity": 6,
+        "active": true
+      },
+      {
+        "id": "sg-2",
+        "name": "Стіл 2",
+        "capacity": 4,
+        "active": true
+      },
+      {
+        "id": "sg-3",
+        "name": "Стіл 3",
+        "capacity": 6,
+        "active": true
+      },
+      {
+        "id": "sg-4",
+        "name": "Стіл 4",
+        "capacity": 8,
+        "active": true
+      }
+    ]
+  },
+  {
+    "id": "pishak",
+    "name": "Клуб «Пішак»",
+    "address": "вул. Пушкінська, 21",
+    "ownerId": null,
+    "tables": [
+      {
+        "id": "p-1",
+        "name": "Стіл 1",
+        "capacity": 4,
+        "active": true
+      },
+      {
+        "id": "p-2",
+        "name": "Стіл 2",
+        "capacity": 4,
+        "active": true
+      },
+      {
+        "id": "p-3",
+        "name": "Стіл 3",
+        "capacity": 6,
+        "active": true
+      },
+      {
+        "id": "p-4",
+        "name": "Стіл 4",
+        "capacity": 6,
+        "active": true
+      },
+      {
+        "id": "p-5",
+        "name": "Стіл 5",
+        "capacity": 10,
+        "active": true
+      }
+    ]
+  }
+]

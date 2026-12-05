@@ -1,0 +1,99 @@
+/* Дизайн-токени «Столи й Кубики» (з ЛР4, таблиці 1–3) */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap&subset=cyrillic');
+
+:root {
+  /* Базова палітра */
+  --eggplant: #3B2150;   /* Баклажан */
+  --amethyst: #5E3A8F;   /* Аметист */
+  --lavender: #B8A4E3;   /* Лаванда */
+  --brass: #C99A3B;      /* Латунь */
+  --lilac-mist: #F4F0F9; /* Бузковий туман */
+  --info: #2F6DB0;
+  --warning: #B7791F;
+  --error: #C0392B;
+  --ink: #1D1726;        /* Чорнило */
+  --graphite: #4A4257;   /* Графіт */
+  --ash: #898197;        /* Попіл */
+  --fog: #D8D2E3;        /* Туман */
+  --white: #FFFFFF;
+  --night: #15111C;      /* Ніч */
+  --dusk: #241D2F;       /* Сутінки */
+
+  /* Тема: світла */
+  --text-primary: var(--ink);
+  --text-secondary: var(--graphite);
+  --text-disabled: var(--ash);
+  --text-error: var(--error);
+  --text-on-button: var(--white);
+  --border-default: var(--ash);
+  --border-disabled: var(--fog);
+  --border-error: var(--error);
+  --button-default: var(--amethyst);
+  --button-hover: var(--eggplant);
+  --button-disabled: var(--fog);
+  --bg-page: var(--lilac-mist);
+  --bg-surface: var(--white);
+  --accent-primary: var(--brass);
+  --accent-secondary: var(--lavender);
+
+  /* Розміри (оцінка з мокапів) */
+  --radius-card: 16px;
+  --radius-button: 12px;
+  --radius-chip: 999px;
+  --border-width: 1px;
+  --border-width-error: 2px;
+  --font-family: 'Montserrat', system-ui, sans-serif;
+
+  /* Токени компонентів (виведені з мокапів light/dark) */
+  --badge-bg: var(--accent-primary);
+  --badge-text: var(--ink);
+  --cover-bg: var(--accent-secondary);
+  --cover-text: var(--text-primary);
+  --video-bg: var(--eggplant);
+  --video-text: var(--white);
+  --video-btn-bg: var(--white);
+  --video-btn-icon: var(--night);
+  --overlay: rgba(21, 17, 28, 0.5);
+  --danger-bg: var(--error);
+  --danger-text: var(--white);
+  --focus-ring: var(--button-default);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --text-primary: var(--lilac-mist);
+  --text-secondary: #C9C0D8;
+  --text-disabled: #6E6680;
+  --text-error: #FF8F84;
+  --text-on-button: var(--night);
+  --border-default: #7F7791;
+  --border-disabled: #3B3348;
+  --border-error: #FF8F84;
+  --button-default: var(--lavender);
+  --button-hover: #D3C7F0;
+  --button-disabled: #3B3348;
+  --bg-page: var(--night);
+  --bg-surface: var(--dusk);
+  --accent-primary: var(--brass);
+  --accent-secondary: var(--amethyst);
+
+  --video-bg: #D3C7F0;
+  --video-text: var(--ink);
+  --video-btn-bg: var(--night);
+  --video-btn-icon: var(--white);
+  --overlay: rgba(0, 0, 0, 0.6);
+  --danger-bg: var(--text-error);
+  --danger-text: var(--night);
+  color-scheme: dark;
+}
+
+/* Стилі тексту: розмір / міжрядковий інтервал / накреслення */
+.text-h1      { font: 700 32px/40px var(--font-family); } /* Назва екрана */
+.text-h2      { font: 600 24px/32px var(--font-family); } /* Розділи, лічильник місць */
+.text-h3      { font: 600 20px/28px var(--font-family); } /* Назви карток, ігор, клубів */
+.text-sub     { font: 500 18px/26px var(--font-family); } /* Підзаголовки блоків */
+.text-body    { font: 400 16px/24px var(--font-family); } /* Основний текст */
+.text-small   { font: 400 14px/20px var(--font-family); } /* Описи, параметри гри */
+.text-caption { font: 400 12px/16px var(--font-family); } /* Повідомлення під полем, бейджі */
+.text-button  { font: 600 16px/24px var(--font-family); } /* Підпис кнопки */
+.text-label   { font: 500 14px/20px var(--font-family); } /* Назва поля, посилання */

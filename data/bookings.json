@@ -1,0 +1,47 @@
+[
+  {
+    "id": "b-e1",
+    "eventId": "e1",
+    "clubId": "mipl",
+    "tableId": "mipl-3",
+    "dayOffset": 2,
+    "startTime": "19:00",
+    "endTime": "21:00"
+  },
+  {
+    "id": "b-e2",
+    "eventId": "e2",
+    "clubId": "shosta-gran",
+    "tableId": "sg-1",
+    "dayOffset": 3,
+    "startTime": "17:00",
+    "endTime": "19:00"
+  },
+  {
+    "id": "b-e3",
+    "eventId": "e3",
+    "clubId": "pishak",
+    "tableId": "p-2",
+    "dayOffset": 4,
+    "startTime": "15:00",
+    "endTime": "17:00"
+  },
+  {
+    "id": "b-e4",
+    "eventId": "e4",
+    "clubId": "mipl",
+    "tableId": "mipl-4",
+    "dayOffset": 3,
+    "startTime": "17:00",
+    "endTime": "19:30"
+  },
+  {
+    "id": "b-e5",
+    "eventId": "e5",
+    "clubId": "shosta-gran",
+    "tableId": "sg-3",
+    "dayOffset": 5,
+    "startTime": "18:00",
+    "endTime": "19:30"
+  }
+]

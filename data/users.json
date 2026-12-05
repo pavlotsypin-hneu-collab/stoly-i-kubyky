@@ -1,0 +1,67 @@
+[
+  {
+    "id": "u-pavlo",
+    "name": "Павло Ципін",
+    "email": "pavlo@demo.ua",
+    "password": "demo123",
+    "role": "player",
+    "city": "Харків"
+  },
+  {
+    "id": "u-olena",
+    "name": "Олена Гордієнко",
+    "email": "olena@demo.ua",
+    "password": "demo123",
+    "role": "organizer",
+    "city": "Харків"
+  },
+  {
+    "id": "u-maksym",
+    "name": "Максим Коваль",
+    "email": "maksym@demo.ua",
+    "password": "demo123",
+    "role": "player",
+    "city": "Харків"
+  },
+  {
+    "id": "u-owner",
+    "name": "Ірина Бондар",
+    "email": "iryna@demo.ua",
+    "password": "demo123",
+    "role": "owner",
+    "city": "Харків",
+    "clubId": "mipl"
+  },
+  {
+    "id": "u-anna",
+    "name": "Анна Литвин",
+    "email": "anna@demo.ua",
+    "password": "demo123",
+    "role": "player",
+    "city": "Харків"
+  },
+  {
+    "id": "u-dmytro",
+    "name": "Дмитро Сидоренко",
+    "email": "dmytro@demo.ua",
+    "password": "demo123",
+    "role": "organizer",
+    "city": "Харків"
+  },
+  {
+    "id": "u-x1",
+    "name": "Олег Мельник",
+    "email": "oleh@demo.ua",
+    "password": "demo123",
+    "role": "player",
+    "city": "Харків"
+  },
+  {
+    "id": "u-x2",
+    "name": "Катерина Бойко",
+    "email": "kateryna@demo.ua",
+    "password": "demo123",
+    "role": "player",
+    "city": "Харків"
+  }
+]
